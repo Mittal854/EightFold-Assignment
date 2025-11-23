@@ -1,0 +1,194 @@
+{
+  "frontend_developer": {
+    "display_name": "Frontend Developer",
+    "hint": "Ask about HTML/CSS, DOM, event loop, React lifecycle/hooks, accessibility, performance.",
+    "example_questions": [
+      "Explain event delegation and when to use it.",
+      "How does React's useEffect differ from componentDidMount?"
+    ]
+  },
+  "backend_developer": {
+    "display_name": "Backend Developer",
+    "hint": "Ask about REST vs GraphQL, database design, ACID, scaling, caching, concurrency.",
+    "example_questions": [
+      "Design a REST API for a todo app and discuss authentication.",
+      "Explain how you would design a database schema for many-to-many relationships."
+    ]
+  },
+  "full_stack": {
+    "display_name": "Full Stack Engineer",
+    "hint": "Mix front & back questions: API design, client-server data flow, deployment pipelines.",
+    "example_questions": [
+      "Describe an end-to-end request for creating a new user account.",
+      "How would you debug a production performance issue?"
+    ]
+  },
+  "sde_intern": {
+    "display_name": "SDE Intern",
+    "hint": "Focus on fundamentals: data structures, complexity, simple coding tasks and debugging.",
+    "example_questions": [
+      "Write a function to detect duplicates in an array.",
+      "Explain time complexity for selection sort."
+    ]
+  },
+  "data_engineer": {
+    "display_name": "Data Engineer",
+    "hint": "Ask about ETL, data pipelines, partitioning, data quality, batch/stream processing.",
+    "example_questions": [
+      "Design a pipeline to ingest large CSVs into a data warehouse.",
+      "Explain differences between batch and stream processing."
+    ]
+  },
+  "ml_engineer": {
+    "display_name": "Machine Learning Engineer",
+    "hint": "Model training/deployment, evaluation metrics, feature engineering, overfitting.",
+    "example_questions": [
+      "How do you prevent overfitting?",
+      "Explain precision vs recall and when to use each."
+    ]
+  },
+  "mobile_developer": {
+    "display_name": "Mobile App Developer",
+    "hint": "Ask about mobile lifecycle, memory/performance, offline sync, platform differences.",
+    "example_questions": [
+      "How do you implement offline sync in a mobile app?",
+      "Explain Android activity lifecycle."
+    ]
+  },
+  "devops_engineer": {
+    "display_name": "DevOps Engineer",
+    "hint": "CI/CD, containers, infra as code, monitoring, rollback strategies.",
+    "example_questions": [
+      "Design a CI pipeline for a microservice.",
+      "How do you design health checks and alerts?"
+    ]
+  },
+  "qa_engineer": {
+    "display_name": "QA Automation Engineer",
+    "hint": "Testing strategies, flaky tests, test coverage, test automation frameworks.",
+    "example_questions": [
+      "How would you reduce flakiness in UI tests?",
+      "Describe test pyramid and where E2E fits."
+    ]
+  },
+  "product_manager": {
+    "display_name": "Product Manager",
+    "hint": "Prioritization, metrics, stakeholder communication, product-market fit.",
+    "example_questions": [
+      "How would you prioritize features for an MVP?",
+      "Describe key metrics for an e-commerce checkout."
+    ]
+  },
+  "sales_executive": {
+    "display_name": "Sales Executive",
+    "hint": "Questions around negotiation, client discovery, KPIs, pipeline management.",
+    "example_questions": [
+      "How do you handle price objections from a client?",
+      "Describe your process for qualifying leads."
+    ]
+  },
+  "customer_support": {
+    "display_name": "Customer Support Representative",
+    "hint": "Handling difficult customers, SLA, escalation, troubleshooting basics.",
+    "example_questions": [
+      "How would you handle an irate customer demanding a refund?",
+      "How do you document recurring issues?"
+    ]
+  },
+  "account_manager": {
+    "display_name": "Account Manager",
+    "hint": "Relationships, upsell, contract renewals, KPIs.",
+    "example_questions": [
+      "How do you build long-term relationships with clients?",
+      "Describe a strategy to increase product usage."
+    ]
+  },
+  "hr_associate": {
+    "display_name": "HR Associate",
+    "hint": "Recruitment process, onboarding, HR compliance, conflict resolution.",
+    "example_questions": [
+      "Describe an onboarding plan for new hires.",
+      "How would you handle a conflict between two employees?"
+    ]
+  },
+  "marketing_intern": {
+    "display_name": "Marketing Intern",
+    "hint": "Basic marketing metrics, channels, campaign analysis, A/B testing.",
+    "example_questions": [
+      "How would you A/B test a landing page?",
+      "Which channels would you try for user acquisition on a small budget?"
+    ]
+  },
+  "finance_analyst": {
+    "display_name": "Finance Analyst",
+    "hint": "Financial modeling, KPIs, variance analysis, budgeting.",
+    "example_questions": [
+      "Explain how you would build a 3-statement financial model.",
+      "What metrics do you track for cash flow health?"
+    ]
+  },
+  "retail_associate": {
+    "display_name": "Retail Store Associate",
+    "hint": "Customer service, POS, loss prevention, upselling basics.",
+    "example_questions": [
+      "How would you handle a returns policy conflict?",
+      "How do you approach suggestive selling on the floor?"
+    ]
+  },
+  "cashier": {
+    "display_name": "Cashier",
+    "hint": "Accuracy, customer service, cash handling, POS systems.",
+    "example_questions": [
+      "How do you ensure cash drawer accuracy at shift end?",
+      "How do you handle disputes over change?"
+    ]
+  },
+  "hospitality_staff": {
+    "display_name": "Hospitality Staff",
+    "hint": "Guest experience, handling complaints, shift coordination.",
+    "example_questions": [
+      "How would you recover a guest's bad experience?",
+      "Describe steps for organizing last minute bookings."
+    ]
+  },
+  "telecaller": {
+    "display_name": "Telecaller",
+    "hint": "Cold calling scripts, objections handling, call metrics.",
+    "example_questions": [
+      "How would you open a cold call?",
+      "How do you handle repeated rejections?"
+    ]
+  },
+  "ux_designer": {
+    "display_name": "UX Designer",
+    "hint": "User research, wireframes, usability testing, design heuristics.",
+    "example_questions": [
+      "Describe your process for conducting a usability test.",
+      "How do you prioritize design changes from user feedback?"
+    ]
+  },
+  "data_analyst": {
+    "display_name": "Data Analyst",
+    "hint": "SQL, data cleaning, visualization, A/B testing.",
+    "example_questions": [
+      "How do you handle missing data?",
+      "Explain how to set up an A/B test and analyze results."
+    ]
+  },
+  "security_engineer": {
+    "display_name": "Security Engineer",
+    "hint": "Threat models, encryption, secure coding, incident response.",
+    "example_questions": [
+      "Describe a threat model for a web application.",
+      "How do you handle vulnerability disclosure?"
+    ]
+  },
+  "system_design": {
+    "display_name": "System Design Engineer",
+    "hint": "Design scalable systems, tradeoffs, data partitioning, caching strategies.",
+    "example_questions": [
+      "Design a URL shortening service.",
+      "How would you design a chat system with millions of users?"
+    ]
+  }
+}

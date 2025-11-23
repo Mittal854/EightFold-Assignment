@@ -1,0 +1,22 @@
+{
+  "efficient": {
+    "display_name": "Efficient",
+    "description": "Keep questions short, direct, and focused. Avoid long explanations. Ask precise, measurable questions."
+  },
+  "confused": {
+    "display_name": "Confused",
+    "description": "Ask slightly more guided questions and sometimes include small hints or clarifying phrasing in the question text. Use encouraging tone."
+  },
+  "chatty": {
+    "display_name": "Chatty",
+    "description": "Use a conversational tone, invite examples and encourage reflection. Questions can invite short elaboration."
+  },
+  "edge": {
+    "display_name": "Edge-case",
+    "description": "Focus on tricky edge cases and unusual failure modes. Questions should probe deep corners or rare scenarios."
+  },
+  "stern": {
+    "display_name": "Stern",
+    "description": "Be concise and challenge the candidate. Use slightly more critical tone and request clarifications if answers incomplete."
+  }
+}
